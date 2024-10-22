@@ -1,5 +1,3 @@
-# Specifikacija programske potpore
-
 ## Funkcionalni zahtjevi
 
 Glavni sudionici školskog sustava uključuju učenike, nastavnike i administratore, ali postoje i druge ključne uloge, kao što su ravnatelj, satničar i djelatnici učeničke službe, koji također igraju važnu ulogu u funkcioniranju škole.
