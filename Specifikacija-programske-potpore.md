@@ -51,7 +51,7 @@ Ravnatelj je odgovoran za nadzor nad izdanim potvrdama za učenike koje  učeni�
 * Poslati privatnu bilo kojem računu
 * Vidjeti vremensku prognozu za grad u kojem se škola nalazi
 
-**Djelatnik učeničke službe može:### ### Djelatnik učeničke službe može:**
+**Djelatnik učeničke službe može:**
 * Registrirati se u sustav
 * Prijaviti se u sustav
 * Poslati traženu potvrdu u obliku PDF dokumenta učeniku putem e-maila
