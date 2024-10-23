@@ -10,15 +10,15 @@ Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, 
 
 1. Podjela uloga
 
-    Brkić Marin – Backend (Team Lead)
-    Jeličić Lovre – Backend/Baze podataka
-    Bošković Marin – Backend
+    Brkić Marin – Backend (Team Lead)<br>
+    Jeličić Lovre – Backend/Baze podataka<br>
+    Bošković Marin – Backend<br>
 
-    Gabrić Grga – Dokumentacija
+    Gabrić Grga – Dokumentacija<br>
 
-    Lovrić Leonarda – UI/UX/Frontend/Dokumentacija
-    Kuzmanić Roko – Frontend
-    Sulić Mislav Luka – Frontend
+    Lovrić Leonarda – UI/UX/Frontend/Dokumentacija<br>
+    Kuzmanić Roko – Frontend<br>
+    Sulić Mislav Luka – Frontend<br>
 
 2. Ime aplikacije
 	- "ClassMate" –> Digitalni školski sustav za upravljanje i komunikaciju
