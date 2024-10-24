@@ -4,6 +4,8 @@ Datum sastanka: 21.10.2024 (Online na diskordu)
 
 Trajanje: 30min
 
+Prisustvovali: Svi
+
 Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, plan razvoja aplikacije
 
 
@@ -23,7 +25,7 @@ Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, 
 	- "ClassMate" –> Digitalni školski sustav za upravljanje i komunikaciju
 3. Dokumentacija
 
-	- Preuzimanje dokumentacije: Grga i Leonarda će preuzeti odgovornost za vođenje dokumentacije, dok će ostali članovi tima pratiti 	  i po potrebi dodavati ili predlagati nove informacije.
+	- Preuzimanje dokumentacije: Grga i Leonarda će preuzeti odgovornost za vođenje dokumentacije, dok će ostali članovi tima pratiti i po potrebi dodavati ili predlagati nove informacije.
 	- Referentne dokumentacije: Koristit ćemo dokumentacije iz prethodnih projekata kao smjernice i vodilje za izradu nove 	  	 	  dokumentacije
 
 4. Daljnji plan
@@ -63,7 +65,7 @@ Teme sastanka i zaključci:
 **#2.1 Sastanak**
 
 
-Datum sastanka: 23.10.2024. (Nakon sastanak s asistentom)
+Datum sastanka: 23.10.2024. (Odma nakon sastanaka sa asistentom)
 
 Trajanje: 50 min
 
@@ -74,13 +76,13 @@ Teme sastanka i zaključci:
 
 1. Dogovaranje oko izgleda i nekih funkcija aplikacije:
 	- Djelatnici škole će osim login podataka u prozoru za prijavu/registraciju imati i polja za odabir škole u koju se prijavljuju i za koju poziciju (nastavnik, satničar…)
-	- Na homepage-u će biti izbornik, raspored(ovisi od osobe do osobe), prognoza i obavijesti (npr. za terensku nastavu)
+	- Na homepage-u biti će izbornik, raspored(različit od osobe do osobe), prognoza i obavijesti (npr. za terensku nastavu)
 	- Ako nema zadnjeg sata, profesor šalje obavijest razredu a predmet ostaje vidljiv u rasporedu
 	- Zahtjevi za potvrde: u zasebnom tabu, vrsta potvrde se bira u padajućem izborniku, studentska služba odobrava zahtjev, potvrda stiže na mail u obliku pdf-a
-	- Poruke: default grupa za cijeli razred sa i bez profesora/razrednika, zasebni razgovori. Izgled jako inspiriran whatsuppom
-	- Satničar će imati padajući izbornik tako da može vidjeti svačiji raspored
-	- Profesor ima statistike razreda u numeričkom obliku i prikazane grafom (npr. koliko ljudi je otvorilo neke materijale i sl.)
-	- Ravnatelj ima opciju slati poruke na razini škole, nema homepage kao i ostali djelatnici
+	- Poruke: automatski dodane grupe za cijeli razred sa i bez profesor, opcija započinjanja zasebni razgovora između učenika. Izgled jako inspiriran whatsuppom
+	- Satničar će imati padajući izbornik tako da može vidjeti svačiji raspored. Odobrava raspored koji slaže agoritam.
+	- Profesor ima statistike razreda prikazane grafom (npr. koliko ljudi je otvorilo neke materijale i sl.)
+	- Ravnatelj ima opciju slati poruke na razini škole, nema homepage kao što imaju ostali djelatnici
 	- upute za dokazak do mjesta terenske nastave će dolaziti u obliku google maps linka u mailu
 
 2. Spomenuto ali još ništa nije odlučeno:
