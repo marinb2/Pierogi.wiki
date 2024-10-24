@@ -6,7 +6,6 @@ Trajanje: 30min
 
 Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, plan razvoja aplikacije
 
--------------------------------------------------------------------------------------------------------
 
 1. Podjela uloga
 
@@ -31,4 +30,65 @@ Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, 
 
 	- Sastanak: Sljedeći sastanak, srijeda 23.10. nakon labosa, daljnji dogovori/skec wireframe-a
 	- Rokovi: Do srijede, 30.10. cilj je imati dovršen wireframe (frontend tim) i arhitekturu (backend tim)
+
+-------------------------------------------------------------------------------------------------------
+
+**#2.0 Sastanak**
+
+
+Datum sastanka: 23.10.2024 (Labos sa asistentom)
+
+Trajanje: 25min
+
+Prisustvovali: Svi
+
+Teme sastanka i zaključci: 
+
+
+1. Instrukcija voditelju grupe od strane asistenta da se u projekt uključi malo aspekata "project managementa"
+
+2. Pitanja i diskusija oko zadatka:
+	- Radimo primarno za jednu školu ali sa opcijom da ih se više doda naknadno (bolje više nego jednu, ali još bolje jednu konkretno nego više škola pa loše)
+	- Umjesto @skole.hr, koristit ćemo @fer.hr i gmail.com za verifikaciju i obavijesti radi jednostavnosti
+	- Najavljeni problemi sa slaganjem rasporeda
+	- Za inicijalno punjenje baze ravnatelj šalje listu djelatnika
+
+
+3. Dogovor za sastanak u utorak 29.10. sa asistentom
+
+
+-------------------------------------------------------------------------------------------------------
+
+
+**#2.1 Sastanak**
+
+
+Datum sastanka: 23.10.2024. (Nakon sastanak s asistentom)
+
+Trajanje: 50 min
+
+Prisustvovali: svi
+
+Teme sastanka i zaključci:
+
+
+1. Dogovaranje oko izgleda i nekih funkcija aplikacije:
+	- Djelatnici škole će osim login podataka u prozoru za prijavu/registraciju imati i polja za odabir škole u koju se prijavljuju i za koju poziciju (nastavnik, satničar…)
+	- Na homepage-u će biti izbornik, raspored(ovisi od osobe do osobe), prognoza i obavijesti (npr. za terensku nastavu)
+	- Ako nema zadnjeg sata, profesor šalje obavijest razredu a predmet ostaje vidljiv u rasporedu
+	- Zahtjevi za potvrde: u zasebnom tabu, vrsta potvrde se bira u padajućem izborniku, studentska služba odobrava zahtjev, potvrda stiže na mail u obliku pdf-a
+	- Poruke: default grupa za cijeli razred sa i bez profesora/razrednika, zasebni razgovori. Izgled jako inspiriran whatsuppom
+	- Satničar će imati padajući izbornik tako da može vidjeti svačiji raspored
+	- Profesor ima statistike razreda u numeričkom obliku i prikazane grafom (npr. koliko ljudi je otvorilo neke materijale i sl.)
+	- Ravnatelj ima opciju slati poruke na razini škole, nema homepage kao i ostali djelatnici
+	- upute za dokazak do mjesta terenske nastave će dolaziti u obliku google maps linka u mailu
+
+2. Spomenuto ali još ništa nije odlučeno:
+	- bolovanja profesora i izmjene rasporeda koje idu uz to
+	- prikaz terenske nastave u rasporedu
+	 
+3. Dogovoren sastanak za backend dio tima u petak 25.10.2024. u 16:00 na diskordu, idući sastanak sa asistentom je iznimno u utorak 20.10.2024. umjesto u srijedu
+
+
+-------------------------------------------------------------------------------------------------------
 
