@@ -1,16 +1,16 @@
+# Programsko inženjerstvo ak.god 2024./2025
 
-### 📘 ClassMate: Digitalni školski sustav za upravljanje i komunikaciju
+**Sveučilište u Zagrebu**
 
-**Projekt ClassMate** razvijen je kao digitalni sustav za unaprjeđenje komunikacije i upravljanja resursima unutar obrazovnih institucija. Pratite naš GitHub Wiki za kompletnu dokumentaciju, uključujući vodiče za korištenje, tehničke specifikacije i sl.
+**Fakultet elektrotehnike i računarstva**
 
-#### 🔗 Korisni linkovi
-- [Glavni repozitorij](https://github.com/marinb2/Pierogi)
-- [Prijava grešaka i prijedlozi poboljšanja](https://github.com/marinb2/Pierogi/issues)
+## ClassMate: Digitalni školski sustav za upravljanje i komunikaciju
 
-#### 📄 Licenca
-Projekt je dio sveučilišnog kolegija i nije namijenjen za komercijalnu uporabu
+- **Tim:** `<TG09.1>`
+- **Ime tima:** Pierogi 
+- **Nastavnik:** Vlado Sruk
 
-#### 👥 Kontakt
-Za dodatne informacije i podršku, kontaktirajte nas na [marin.brkic@fer.hr](marin.brkic@fer.hr)
+
+
 
 
