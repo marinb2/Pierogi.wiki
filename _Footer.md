@@ -1,4 +1,3 @@
----
 
 ### 📘 ClassMate: Digitalni školski sustav za upravljanje i komunikaciju
 
@@ -14,4 +13,4 @@ Projekt je dio sveučilišnog kolegija i nije namijenjen za komercijalnu uporabu
 #### 👥 Kontakt
 Za dodatne informacije i podršku, kontaktirajte nas na [marin.brkic@fer.hr](marin.brkic@fer.hr)
 
----
+
