@@ -94,3 +94,38 @@ Teme sastanka i zaključci:
 
 -------------------------------------------------------------------------------------------------------
 
+**#3. Sastanak**
+
+Datum sastanka: 25.10.2024. (Online na diskordu)
+
+Trajanje: 1 sat
+
+Prisustvovali: Brkić Marin, Jeličić Lovre,  Bošković Marin
+
+Teme sastanka i zaključci:
+
+1. Napravljena baza - prvo izdanje jako podložno promjenama
+
+2. Uređena arhitektura
+	2.1 Pregled glavne strukture direktorija:
+
+    		-src/main/java/com/classmate: Glavni direktorij s izvornim kodom aplikacije.
+
+   		-com/classmate: Osnovni package aplikacije.
+	2.2 Opis ključnih paketa:
+
+   		-config: Sadrži konfiguracijske klase (sigurnost, baza podataka).
+   		- controller: REST kontroleri za API endpointove – ključni za komunikaciju s frontendom.
+    		-model: Entiteti koji predstavljaju podatke iz baze. Npr Student 
+   		- repository: Klase za pristup podacima (čitanje, ažuriranje itd.), nasljeđuju JpaRepository ili CrudRepository.
+   		- service: Poslovna logika, posrednici između kontrolera i repozitorija i omogućuju obradu podataka prije nego što ih se pošalje ili preuzme iz baze. Primjer bi bila klasa StudentService, koja sadrži metode za rad s podacima o studentima.
+
+	2.3 Pojedinačne važne datoteke:
+
+    		-ClassMateApplication.java: Glavna klasa aplikacije s anotacijom @SpringBootApplication, koristi se za pokretanje aplikacije.
+   		- resources/application.properties: Postavke konfiguracije – baza podataka, port aplikacije, i ostalo.
+
+
+-------------------------------------------------------------------------------------------------------
+
+
