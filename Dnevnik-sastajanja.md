@@ -1,4 +1,4 @@
-**#1 Sastanak**
+### **#1 Sastanak**
 
 Datum sastanka: 21.10.2024 (Online na diskordu)
 
@@ -35,7 +35,7 @@ Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, 
 
 -------------------------------------------------------------------------------------------------------
 
-**#2.0 Sastanak**
+### **#2.0 Sastanak**
 
 
 Datum sastanka: 23.10.2024 (Labos sa asistentom)
@@ -62,7 +62,7 @@ Teme sastanka i zaključci:
 -------------------------------------------------------------------------------------------------------
 
 
-**#2.1 Sastanak**
+### **#2.1 Sastanak**
 
 
 Datum sastanka: 23.10.2024. (Odma nakon sastanaka sa asistentom)
@@ -94,7 +94,7 @@ Teme sastanka i zaključci:
 
 -------------------------------------------------------------------------------------------------------
 
-**#3. Sastanak**
+### **#3. Sastanak**
 
 Datum sastanka: 25.10.2024. (Online na diskordu)
 
@@ -127,5 +127,5 @@ Teme sastanka i zaključci:
 
 
 -------------------------------------------------------------------------------------------------------
-
+### **#4. Sastanak**
 
