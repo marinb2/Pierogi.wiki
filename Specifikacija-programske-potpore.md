@@ -68,3 +68,40 @@ Ravnatelj je odgovoran za nadzor nad izdanim potvrdama za učenike koje  učeni�
 * Pohranjuje sve podatke o učenicima i njihovim školskim aktivnostima
 * Pohranjuje sve potrebne podatke o nastavnicima i rasporedima
 * Pohranjuje podatke o resursima škole
+
+### Dijagrami obrazaca uporabe
+
+- ![korisnik i ucenik_page-0001](https://github.com/user-attachments/assets/90c29db5-71af-463a-9a9b-15a1dbe4d9c0)
+
+Dijagram obrasca uporabe, funkcionalnost korisnika i učenika
+
+
+- ![nastavnik_page-0001](https://github.com/user-attachments/assets/72923291-22e9-4024-b335-5f0322901ae5)
+
+Dijagram obrasca uporabe, funkcionalnost nastavnika
+
+
+- ![satnicar i ravnatelj_page-0001](https://github.com/user-attachments/assets/5a705e29-d970-446c-81d5-77a8872cc148)
+
+Dijagram obrasca uporabe, funkcionalnost satničara i ravnatelja
+
+
+***
+
+***
+
+### Sekvencijski dijagrami
+
+- ![UC2 SEKVENCIJSKI_page-0001](https://github.com/user-attachments/assets/ae5422b6-f990-46a9-bd05-d5910d4801bd)
+
+UC2 - opis
+
+- ![UC6 SEKVENCIJSKI_page-0001](https://github.com/user-attachments/assets/5ba365d5-da79-49f2-a0d0-5b9d0398357f)
+UC6 - opis
+
+- ![UC16 SEKVENCIJSKI_page-0001](https://github.com/user-attachments/assets/3d511ce4-b82b-4eb3-8ea5-180a9d1b0fb2)
+
+UC16 - opis
+
+
+
