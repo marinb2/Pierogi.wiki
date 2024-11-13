@@ -91,16 +91,19 @@ Dijagram obrasca uporabe, funkcionalnost satničara i ravnatelja
 
 ### Sekvencijski dijagrami
 
-- ![UC2 SEKVENCIJSKI_page-0001](https://github.com/user-attachments/assets/ae5422b6-f990-46a9-bd05-d5910d4801bd)
-
 UC2 - opis u procesu...
 
-- ![UC6 SEKVENCIJSKI_page-0001](https://github.com/user-attachments/assets/5ba365d5-da79-49f2-a0d0-5b9d0398357f)
+- ![UC2 SEKVENCIJSKI](https://github.com/user-attachments/assets/5bd31b7c-5294-4b14-ba1d-0bfea5fefff4)
+
 UC6 - opis u procesu...
+
+
+- ![UC6 SEKVENCIJSKI_page-0001](https://github.com/user-attachments/assets/5ba365d5-da79-49f2-a0d0-5b9d0398357f)
+
+UC16 - opis u procesu...
 
 - ![UC16 SEKVENCIJSKI_page-0001](https://github.com/user-attachments/assets/3d511ce4-b82b-4eb3-8ea5-180a9d1b0fb2)
 
-UC16 - opis u procesu...
 
 
 
