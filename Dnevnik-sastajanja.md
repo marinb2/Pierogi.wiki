@@ -1,10 +1,10 @@
 ### **#1 Sastanak**
 
-Datum sastanka: 21.10.2024 (Online na diskordu)
+Datum sastanka: 21. listopada 2024. (Online na diskordu)
 
 Trajanje: 30min
 
-Prisustvovali: Svi
+Prisustvovali: Bošković Marin, Brkić Marin, Gabrić Grga, Jeličić Lovre, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić 
 
 Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, plan razvoja aplikacije
 
@@ -38,11 +38,11 @@ Tema sastanka: Podjela uloga, imenovanje aplikacije, dogovor oko dokumentacije, 
 ### **#2.0 Sastanak**
 
 
-Datum sastanka: 23.10.2024 (Labos sa asistentom)
+Datum sastanka: 23. listopada 2024 (Labos sa asistentom)
 
 Trajanje: 25min
 
-Prisustvovali: Svi
+Prisustvovali: Bošković Marin, Brkić Marin, Gabrić Grga, Jeličić Lovre, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić 
 
 Teme sastanka i zaključci: 
 
@@ -65,11 +65,11 @@ Teme sastanka i zaključci:
 ### **#2.1 Sastanak**
 
 
-Datum sastanka: 23.10.2024. (Odma nakon sastanaka sa asistentom)
+Datum sastanka: 23. listopada 2024. (Odma nakon sastanaka sa asistentom)
 
 Trajanje: 50 min
 
-Prisustvovali: svi
+Prisustvovali: Bošković Marin, Brkić Marin, Gabrić Grga, Jeličić Lovre, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić 
 
 Teme sastanka i zaključci:
 
@@ -96,7 +96,7 @@ Teme sastanka i zaključci:
 
 ### **#3. Sastanak**
 
-Datum sastanka: 25.10.2024. (Online na diskordu)
+Datum sastanka: 25. listopada 2024. (Online na diskordu)
 
 Trajanje: 1 sat
 
@@ -129,3 +129,40 @@ Teme sastanka i zaključci:
 -------------------------------------------------------------------------------------------------------
 ### **#4. Sastanak**
 
+Datum sastanka: 6. studenog 2024. 
+
+Trajanje: 30min
+
+: Bošković Marin, Brkić Marin, Gabrić Grga, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić (svi osim Lovre)
+
+Teme sastanka i zaključci:
+
+1. Napravili i demonstrirali google authentication - (samo funkcionalnost bez izgleda). Odlučeno da ćemo se prijavljivati samo google-om
+
+2. Registracija u sustav i odabir uloga će biti predstavljena kao jedna funkcionalnost za provjeru napretka 
+
+3. U UC2 sekvencijski dijagram treba dodati "Google" stupac. Jedan od ostala 2 sekvencijska zamjeniti nekim težim
+
+4. Treba implementirati dijagram arhitekture sustava i napisati kratki opis istog
+
+5. "Odobren" izgled stranice homepage-a, obavijesti i razgovora
+
+6. Daljni plan
+
+	6.1 Treba odrediti izgled stranica za prijavu/registraciju i kalendar. 
+
+	6.2 login treba raditi (komunicirati s bazom)
+
+	6.3 Srediti dokumentaciju da bude sličnija template-u s githuba
+
+	6.4 Dogovoren backend sastanak u petak online i dolazak na idući termin labosa
+
+
+-------------------------------------------------------------------------------------------------------
+### **#5. Sastanak**
+
+Datum sastanka: 13. studenog 2024. 
+
+Trajanje: 30min
+
+Prisustvovali:
