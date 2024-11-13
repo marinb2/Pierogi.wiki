@@ -91,8 +91,7 @@ Dijagram obrasca uporabe, funkcionalnost satničara i ravnatelja
 
 ### Sekvencijski dijagrami
 
-UC2 - opis u procesu...
-
+**UC2 **- Učenik pokreće proces prijave u sustav putem web aplikacije, koja prikazuje prozor za unos podataka za prijavu. Nakon toga učenik unosi svoje podatke za prijavu, koje web aplikacija zatim šalje Google serveru na autentifikaciju. Server obrađuje podatke i vraća odgovor o uspješnosti autentifikacije. Ako je potvrđena, web aplikacija provjerava valjanost podataka u bazi podataka. Ako autentifikacija nije uspijela, učeniku se ispisuje odgovarajuća poruka i vraća ga na ponovni upis podataka. Ako je autentifikacija uspješna i podaci su provjereni s bazom, učenik se usmjerava na početnu stranicu sustava (uspješna prijava u sustav). U slučaju uspješne autentifikacije i nepotvrđenosti podataka od strane baze, učenika se vraća na ponovni upis podataka i dodatno obavještava učenika o mogućnosti registracije (jer još nije u bazi).
 - ![UC2 SEKVENCIJSKI](https://github.com/user-attachments/assets/5bd31b7c-5294-4b14-ba1d-0bfea5fefff4)
 
 UC6 - opis u procesu...
