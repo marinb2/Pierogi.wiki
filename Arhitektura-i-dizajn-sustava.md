@@ -5,7 +5,7 @@
 ## Organizacija aplikacije
 # Baza Podataka
 
-Za potrebe našeg sustava koristit ćemo relacijsku bazu podataka koja svojom strukturom olakšava modeliranje stvarnog svijeta. Gradivna jedinica baze je relacija, odnosno tablica koja je definirana svojim imenom i skupom atributa. Zadaća baze podataka je brza i jednostavna pohrana, izmjena i dohvati podataka za daljnju obradu. Baza podataka ove aplikacije sastoji se od sljedećih entiteta:
+Za potrebe naše aplikacije e-Školska komunikacija koristit ćemo relacijsku bazu podataka, koja svojom strukturom omogućuje jasno i učinkovito modeliranje osnovnih koncepata sustava s primjenom u stvarnom svijetu. Baza će se sastojati od tablica (relacija), pri čemu svaka tablica ima definirano ime i skup atributa koji opisuju njezine podatke. Glavna svrha baze podataka je osigurati brzu, pouzdanu pohranu, jednostavnu izmjenu i dohvat podataka za daljnju obradu i analizu. Struktura baze podataka naše aplikacije uključuje ključne entitete koji podržavaju sve potrebne funkcionalnosti za učinkovitu komunikaciju unutar školskog sustava. Oni su redom:
 
 
 - OAuth_Tokens
