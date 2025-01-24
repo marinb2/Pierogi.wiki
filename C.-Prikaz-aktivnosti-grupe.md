@@ -252,9 +252,9 @@ Teme sastanka i zaključci:
 
 |          **Komponente**          | **Bošković Marin** | **Brkić Marin** | **Gabrić Grga** | **Jeličić Lovre** | **Kuzmanić Roko** | **Lovrić Leonarda** | **Mislav Luka Sulić** |
 |:--------------------------------:|:------------------:|:---------------:|:---------------:|:-----------------:|:-----------------:|:-------------------:|:---------------------:|
-|       Upravljanje Projektom      |                    |        20       |        0        |        0          |         0         |          15           |           2            |
+|       Upravljanje Projektom      |          5          |        20       |        0        |        0          |         0         |          15           |           2            |
 |      Opis projektnog zadatka     |                    |        0        |        10       |        0          |         0         |           2          |           0            |
-|       Funkcionalni zahtjevi      |                    |        0        |       0,5       |        0          |         0         |           6          |           0            |
+|       Funkcionalni zahtjevi      |          3          |        0        |       0,5       |        0          |         0         |           6          |           0            |
 |      Opis pojedinih obrazaca     |                    |        0        |        0        |        0          |         0         |           6          |           0            |
 |         Dijagram obrazaca        |                    |        0        |        4        |        0          |         0         |           0          |           0            |
 |      Sekvencijski dijagrami      |                    |        0        |        7        |        0          |         0         |           0           |           0            |
@@ -272,7 +272,7 @@ Teme sastanka i zaključci:
 |        Dnevnik sastajanja        |                    |        0        |        4        |        0          |         0         |           5          |           0            |
 |      Zaključak i budući rad      |                    |        0        |        0        |        0          |         0         |           2          |           0            |
 |         Popis literature         |                    |        0        |        0        |        0          |         0         |           1         |           0            |
-|    Razvoj aplikacije             |                    |        80       |        0        |        50          |         60        |          5           |           54            |
+|    Razvoj aplikacije             |       60             |        80       |        0        |        50          |         60        |          5           |           54            |
 |    Prezentacija         |                    |        0        |        0        |        0          |         0         |           5         |           0            |
 
 # Dijagram pregleda promjena
