@@ -259,7 +259,7 @@ Teme sastanka i zaključci:
 |           Baza podataka          |                    |        10       |                 |        10         |         0         |           0          |           0            |
 |         Dijagram razreda         |                    |        0        |                 |        2          |         0         |           0          |           0            |
 |          Dijagram stanja         |                    |        0        |                 |        0          |         0         |           0          |           0            |
-|        Dijagram aktivnosti       |                    |        0        |                 |        0          |         0         |           3          |           1            |
+|        Dijagram aktivnosti       |                    |        0        |                 |        0          |         0         |           1          |           1            |
 |        Dijagram komponenti       |                    |        0        |                 |        0          |         0         |           0          |           0            |
 |   Korištene tehnologije i alati  |                    |        0        |                 |        5          |         0         |           0          |           0            |
 | Ispitivanje programskog rješenja |                    |        10       |                 |        0          |         0         |           2          |           0            |
