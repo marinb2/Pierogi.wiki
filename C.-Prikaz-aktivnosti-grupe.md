@@ -274,11 +274,8 @@ Teme sastanka i zaključci:
 # Kjučni izazovi i rješenja
 Tijekom rada na projektu suočili smo se s brojnim izazovima koji su zahtijevali timsku suradnju, kreativnost i predanost u njihovom rješavanju. Ključni izazovi uključivali su usklađivanje među članovima tima, tehničke poteškoće povezane s implementacijom i specifične probleme prilikom deployanja aplikacije na platformu Render.com.
 
-**Timski rad i usklađivanje**
-Jedan od najvećih izazova bio je održavanje učinkovite komunikacije među članovima tima, s obzirom na različite obaveze i radne stilove. Iako je to u početku uzrokovalo određene nesporazume, uspjeli smo razviti jasan sustav komunikacije i redovite sastanke koji su omogućili bolje usklađivanje. Svaki član tima pokazao je odgovornost i poštovao zadane rokove, što je na kraju doprinijelo uspješnom završetku projekta.
+* **Timski rad i usklađivanje**; Jedan od najvećih izazova bio je održavanje učinkovite komunikacije među članovima tima, s obzirom na različite obaveze i radne stilove. Iako je to u početku uzrokovalo određene nesporazume, uspjeli smo razviti jasan sustav komunikacije i redovite sastanke koji su omogućili bolje usklađivanje. Svaki član tima pokazao je odgovornost i poštovao zadane rokove, što je na kraju doprinijelo uspješnom završetku projekta.
 
-**Tehnički izazovi**
-Jedan od glavnih tehničkih problema bio je povezan s deployanjem aplikacije na platformu Render.com. Tijekom tog procesa suočili smo se s poteškoćama poput konfiguracije okruženja, optimizacije performansi te kompatibilnosti određenih servisa. Iako je deployanje u početku bilo izazovno, uz dodatno istraživanje i timsku suradnju uspjeli smo uspješno riješiti sve prepreke te omogućiti stabilno i funkcionalno okruženje za našu aplikaciju.
+* **Tehnički izazovi**; Jedan od glavnih tehničkih problema bio je povezan s deployanjem aplikacije na platformu Render.com. Tijekom tog procesa suočili smo se s poteškoćama poput konfiguracije okruženja, optimizacije performansi te kompatibilnosti određenih servisa. Iako je deployanje u početku bilo izazovno, uz dodatno istraživanje i timsku suradnju uspjeli smo uspješno riješiti sve prepreke te omogućiti stabilno i funkcionalno okruženje za našu aplikaciju.
 
-**Suradnja i završetak**
-Na kraju, svi članovi tima pokazali su profesionalizam i predanost. Usprkos početnim izazovima, timska suradnja postala je ključna snaga našeg projekta. Svaki član doprinio je kvaliteti rješenja, što je rezultiralo uspješnim završetkom svih zadataka i zadovoljavanjem projektnih ciljeva.
+* **Suradnja i završetak**; Na kraju, svi članovi tima pokazali su profesionalizam i predanost. Usprkos početnim izazovima, timska suradnja postala je ključna snaga našeg projekta. Svaki član doprinio je kvaliteti rješenja, što je rezultiralo uspješnim završetkom svih zadataka i zadovoljavanjem projektnih ciljeva.
