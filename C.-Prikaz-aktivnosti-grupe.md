@@ -243,6 +243,7 @@ Teme sastanka i zaključci:
 - Dogovor o izradi prezentacije i dodijeli zadataka.
 - Završetak dokumentacije i testiranja u različitim okruženjima.
 
+
 ***
 # Tablica aktivnosti 
 
