@@ -196,7 +196,7 @@ Teme sastanka i zaključci: Završiti dokumentaciju, spojiti formu za registraci
 |        Dnevnik sastajanja        |                    |        0        |                 |                   |                   |                     |           0            |
 |      Zaključak i budući rad      |                    |        0        |                 |                   |                   |                     |           0            |
 |         Popis literature         |                    |        0        |                 |                   |                   |                     |           0            |
-|    Razvoj aplikacije             |                    |        80       |                 |                   |                   |                     |           54            |
+|    Razvoj aplikacije             |                    |        80       |                 |                   |         60        |                     |           54            |
 # Dijagram pregleda promjena
 
 # Kjučni izazovi i rješenja
