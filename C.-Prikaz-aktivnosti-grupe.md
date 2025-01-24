@@ -1,3 +1,6 @@
+# Plan rada
+![Product Launch Roadmap2](https://github.com/user-attachments/assets/f2fe45bb-4c3f-43cb-af27-89d2b33455dc)
+
 # Dnevnik sastajanja
 
 ### **#1 Sastanak**
