@@ -176,27 +176,27 @@ Teme sastanka i zaključci: Završiti dokumentaciju, spojiti formu za registraci
 
 |          **Komponente**          | **Bošković Marin** | **Brkić Marin** | **Gabrić Grga** | **Jeličić Lovre** | **Kuzmanić Roko** | **Lovrić Leonarda** | **Mislav Luka Sulić** |
 |:--------------------------------:|:------------------:|:---------------:|:---------------:|:-----------------:|:-----------------:|:-------------------:|:---------------------:|
-|       Upravljanje Projektom      |                    |                 |                 |                   |                   |                     |           10            |
-|      Opis projektnog zadatka     |                    |                 |                 |                   |                   |                     |           1            |
-|       Funkcionalni zahtjevi      |                    |                 |                 |                   |                   |                     |           15            |
+|       Upravljanje Projektom      |                    |                 |                 |                   |                   |                     |           2            |
+|      Opis projektnog zadatka     |                    |                 |                 |                   |                   |                     |           0            |
+|       Funkcionalni zahtjevi      |                    |                 |                 |                   |                   |                     |           0            |
 |      Opis pojedinih obrazaca     |                    |                 |                 |                   |                   |                     |           0            |
 |         Dijagram obrazaca        |                    |                 |                 |                   |                   |                     |           0            |
 |      Sekvencijski dijagrami      |                    |                 |                 |                   |                   |                     |           0            |
 |       Opis ostalih zahtjeva      |                    |                 |                 |                   |                   |                     |           0            |
-|   Arhitektura i dizajn sustava   |                    |                 |                 |                   |                   |                     |           10            |
+|   Arhitektura i dizajn sustava   |                    |                 |                 |                   |                   |                     |           0            |
 |           Baza podataka          |                    |                 |                 |                   |                   |                     |           0            |
 |         Dijagram razreda         |                    |                 |                 |                   |                   |                     |           0            |
 |          Dijagram stanja         |                    |                 |                 |                   |                   |                     |           0            |
 |        Dijagram aktivnosti       |                    |                 |                 |                   |                   |                     |           1            |
 |        Dijagram komponenti       |                    |                 |                 |                   |                   |                     |           0            |
-|   Korištene tehnologije i alati  |                    |                 |                 |                   |                   |                     |           20            |
+|   Korištene tehnologije i alati  |                    |                 |                 |                   |                   |                     |           0            |
 | Ispitivanje programskog rješenja |                    |                 |                 |                   |                   |                     |           0            |
 |       Dijagram razmještaja       |                    |                 |                 |                   |                   |                     |           0            |
 |     Upute za puštanje u pogon    |                    |                 |                 |                   |                   |                     |           0            |
 |        Dnevnik sastajanja        |                    |                 |                 |                   |                   |                     |           0            |
 |      Zaključak i budući rad      |                    |                 |                 |                   |                   |                     |           0            |
 |         Popis literature         |                    |                 |                 |                   |                   |                     |           0            |
-|    Dodatne stavke placeholder    |                    |                 |                 |                   |                   |                     |           0            |
+|    Razvoj aplikacije    |                    |                 |                 |                   |                   |                     |           54            |
 # Dijagram pregleda promjena
 
 # Kjučni izazovi i rješenja
