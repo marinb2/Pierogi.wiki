@@ -166,7 +166,82 @@ Trajanje: 30min u sklopu labaratorijske vježbe
 Prisustvovali: Brkić Marin, Jeličić Lovre, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić 
 
 Teme sastanka i zaključci: Završiti dokumentaciju, spojiti formu za registraciju sa bazom podataka prije predaje u petak. 
+-------------------------------------------------------------------------------------------------------
 
+### **#6. Sastanak**
+
+Datum sastanka: 18. studenog 2024. (Online na Discordu)
+
+Trajanje: 45min
+
+Prisustvovali: Bošković Marin, Brkić Marin, Gabrić Grga, Jeličić Lovre, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić
+
+Teme sastanka i zaključci:  
+- Pregled napretka (spajanje registracije i Google autentifikacije na bazu).  
+- Plan za role-based pristup (admin, nastavnik, učenik).  
+- Rješavanje problema sa deployem.
+
+---
+
+### **#7. Sastanak**
+
+Datum sastanka: 28. studenog 2024. (Labos sa asistentom)
+
+Trajanje: 30min
+
+Prisustvovali: Bošković Marin, Brkić Marin, Gabrić Grga, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić
+
+Teme sastanka i zaključci:  
+- Demonstrirane funkcionalnosti (prijava, registracija, početni kalendar).  
+- Asistent predložio testiranje API-ja pomoću Postmana.  
+- Plan:
+  - Backend: Endpointovi za raspored.
+  - Frontend: Optimizacija korisničkog sučelja za mobilne uređaje.
+
+---
+
+### **#8. Sastanak**
+
+Datum sastanka: 15. prosinca 2024. (Online na Discordu)
+
+Trajanje: 1 sat
+
+Prisustvovali: Bošković Marin, Brkić Marin, Gabrić Grga, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić
+
+Teme sastanka i zaključci:  
+- Kalendar prikazuje tjedni raspored s obavijestima.
+- Napravljena funkcionalnost poruka.
+- Plan za završetak testnih slučajeva i ažuriranje dokumentacije.
+
+---
+
+### **#9. Sastanak**
+
+Datum sastanka: 3. siječnja 2025. (Online)
+
+Trajanje: 30min
+
+Prisustvovali: Brkić Marin, Gabrić Grga, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić
+
+Teme sastanka i zaključci:  
+- Demonstrirane sve funkcionalnosti aplikacije.
+- Testiranje i popravljanje grešaka sa funkcionalnosti rasporeda.
+- Plan za završetak sustava do 8. siječnja 2024.
+
+---
+
+### **#10. Sastanak**
+
+Datum sastanka: 8. siječnja 2025. (Online na Discordu)
+
+Trajanje: 1 sat
+
+Prisustvovali: Bošković Marin, Brkić Marin, Gabrić Grga, Jeličić Lovre, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić
+
+Teme sastanka i zaključci:  
+- Finalni pregled aplikacije i funkcionalnosti.
+- Dogovor o izradi prezentacije i dodijeli zadataka.
+- Završetak dokumentacije i testiranja u različitim okruženjima.
 
 ***
 # Plan rada
