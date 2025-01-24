@@ -262,7 +262,6 @@ Teme sastanka i zaključci:
 |   Arhitektura i dizajn sustava   |          0          |        0        |        0        |        5          |         0         |           5          |           0            |
 |           Baza podataka          |          0          |        10       |        0        |        10         |         0         |           0          |           0            |
 |         Dijagram razreda         |          0          |        0        |       0,5       |        2          |         0         |           0          |           0            |
-|          Dijagram stanja         |          0          |        0        |        0        |        0          |         0         |           0          |           0            |
 |        Dijagram aktivnosti       |          0          |        0        |        0        |        0          |         0         |           1          |           1            |
 |        Dijagram komponenti       |           0         |        0        |        7        |        0          |         0         |           0          |           0            |
 |   Korištene tehnologije i alati  |          0          |        0        |        0        |        5          |         0         |           0          |           0            |
