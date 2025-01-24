@@ -253,27 +253,27 @@ Teme sastanka i zaključci:
 |          **Komponente**          | **Bošković Marin** | **Brkić Marin** | **Gabrić Grga** | **Jeličić Lovre** | **Kuzmanić Roko** | **Lovrić Leonarda** | **Mislav Luka Sulić** |
 |:--------------------------------:|:------------------:|:---------------:|:---------------:|:-----------------:|:-----------------:|:-------------------:|:---------------------:|
 |       Upravljanje Projektom      |          5          |        20       |        0        |        0          |         0         |          15           |           2            |
-|      Opis projektnog zadatka     |                    |        0        |        10       |        0          |         0         |           2          |           0            |
+|      Opis projektnog zadatka     |          0          |        0        |        10       |        0          |         0         |           2          |           0            |
 |       Funkcionalni zahtjevi      |          3          |        0        |       0,5       |        0          |         0         |           6          |           0            |
-|      Opis pojedinih obrazaca     |                    |        0        |        0        |        0          |         0         |           6          |           0            |
-|         Dijagram obrazaca        |                    |        0        |        4        |        0          |         0         |           0          |           0            |
-|      Sekvencijski dijagrami      |                    |        0        |        7        |        0          |         0         |           0           |           0            |
-|       Opis ostalih zahtjeva      |                    |        0        |        0        |        0          |         0         |           2          |           0            |
-|   Arhitektura i dizajn sustava   |                    |        0        |        0        |        5          |         0         |           5          |           0            |
-|           Baza podataka          |                    |        10       |        0        |        10         |         0         |           0          |           0            |
-|         Dijagram razreda         |                    |        0        |       0,5       |        2          |         0         |           0          |           0            |
-|          Dijagram stanja         |                    |        0        |        0        |        0          |         0         |           0          |           0            |
-|        Dijagram aktivnosti       |                    |        0        |        0        |        0          |         0         |           1          |           1            |
-|        Dijagram komponenti       |                    |        0        |        7        |        0          |         0         |           0          |           0            |
-|   Korištene tehnologije i alati  |                    |        0        |        0        |        5          |         0         |           0          |           0            |
-| Ispitivanje programskog rješenja |                    |        10       |        0        |        0          |         0         |           2          |           0            |
-|       Dijagram razmještaja       |                    |        0        |        4        |        0          |         0         |           0          |           0            |
-|     Upute za puštanje u pogon    |                    |        0        |        0        |        0          |         0         |           5          |           0            |
-|        Dnevnik sastajanja        |                    |        0        |        4        |        0          |         0         |           5          |           0            |
-|      Zaključak i budući rad      |                    |        0        |        0        |        0          |         0         |           2          |           0            |
-|         Popis literature         |                    |        0        |        0        |        0          |         0         |           1         |           0            |
+|      Opis pojedinih obrazaca     |          0          |        0        |        0        |        0          |         0         |           6          |           0            |
+|         Dijagram obrazaca        |          0          |        0        |        4        |        0          |         0         |           0          |           0            |
+|      Sekvencijski dijagrami      |          0          |        0        |        7        |        0          |         0         |           0           |           0            |
+|       Opis ostalih zahtjeva      |          0          |        0        |        0        |        0          |         0         |           2          |           0            |
+|   Arhitektura i dizajn sustava   |          0          |        0        |        0        |        5          |         0         |           5          |           0            |
+|           Baza podataka          |          0          |        10       |        0        |        10         |         0         |           0          |           0            |
+|         Dijagram razreda         |          0          |        0        |       0,5       |        2          |         0         |           0          |           0            |
+|          Dijagram stanja         |          0          |        0        |        0        |        0          |         0         |           0          |           0            |
+|        Dijagram aktivnosti       |          0          |        0        |        0        |        0          |         0         |           1          |           1            |
+|        Dijagram komponenti       |           0         |        0        |        7        |        0          |         0         |           0          |           0            |
+|   Korištene tehnologije i alati  |          0          |        0        |        0        |        5          |         0         |           0          |           0            |
+| Ispitivanje programskog rješenja |          0          |        10       |        0        |        0          |         0         |           2          |           0            |
+|       Dijagram razmještaja       |           0         |        0        |        4        |        0          |         0         |           0          |           0            |
+|     Upute za puštanje u pogon    |          0          |        0        |        0        |        0          |         0         |           5          |           0            |
+|        Dnevnik sastajanja        |          0          |        0        |        4        |        0          |         0         |           5          |           0            |
+|      Zaključak i budući rad      |         0           |        0        |        0        |        0          |         0         |           2          |           0            |
+|         Popis literature         |          0          |        0        |        0        |        0          |         0         |           1         |           0            |
 |    Razvoj aplikacije             |       60             |        80       |        0        |        50          |         60        |          5           |           54            |
-|    Prezentacija         |                    |        0        |        0        |        0          |         0         |           5         |           0            |
+|    Prezentacija         |          0          |        0        |        0        |        0          |         0         |           5         |           0            |
 
 # Dijagram pregleda promjena
 ![Commits over time](https://github.com/user-attachments/assets/ff6745c4-b164-4ffa-a8df-b676d69c2ddb)
