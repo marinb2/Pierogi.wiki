@@ -270,6 +270,8 @@ Teme sastanka i zaključci:
 |         Popis literature         |                    |        0        |                 |        0          |         0         |           1         |           0            |
 |    Razvoj aplikacije             |                    |        80       |                 |        50          |         60        |          5           |           54            |
 # Dijagram pregleda promjena
+![Commits over time](https://github.com/user-attachments/assets/ff6745c4-b164-4ffa-a8df-b676d69c2ddb)
+
 
 # Kjučni izazovi i rješenja
 Tijekom rada na projektu suočili smo se s brojnim izazovima koji su zahtijevali timsku suradnju, kreativnost i predanost u njihovom rješavanju. Ključni izazovi uključivali su usklađivanje među članovima tima, tehničke poteškoće povezane s implementacijom i specifične probleme prilikom deployanja aplikacije na platformu Render.com.
