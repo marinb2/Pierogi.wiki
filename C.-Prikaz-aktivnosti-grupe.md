@@ -269,6 +269,8 @@ Teme sastanka i zaključci:
 |      Zaključak i budući rad      |                    |        0        |                 |        0          |         0         |           2          |           0            |
 |         Popis literature         |                    |        0        |                 |        0          |         0         |           1         |           0            |
 |    Razvoj aplikacije             |                    |        80       |                 |        50          |         60        |          5           |           54            |
+|         Popis literature         |                    |        0        |                 |        0          |         0         |           5         |           0            |
+
 # Dijagram pregleda promjena
 ![Commits over time](https://github.com/user-attachments/assets/ff6745c4-b164-4ffa-a8df-b676d69c2ddb)
 
