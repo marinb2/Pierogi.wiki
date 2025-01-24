@@ -164,8 +164,8 @@ Datum sastanka: 13. studenog 2024.
 Trajanje: 30min u sklopu labaratorijske vježbe
 
 Prisustvovali: Brkić Marin, Jeličić Lovre, Kuzmanić Roko, Lovrić Leonarda, Mislav Luka Sulić 
-
 Teme sastanka i zaključci: Završiti dokumentaciju, spojiti formu za registraciju sa bazom podataka prije predaje u petak. 
+
 -------------------------------------------------------------------------------------------------------
 
 ### **#6. Sastanak**
@@ -244,34 +244,31 @@ Teme sastanka i zaključci:
 - Završetak dokumentacije i testiranja u različitim okruženjima.
 
 ***
-# Plan rada
-
 # Tablica aktivnosti 
-
 
 |          **Komponente**          | **Bošković Marin** | **Brkić Marin** | **Gabrić Grga** | **Jeličić Lovre** | **Kuzmanić Roko** | **Lovrić Leonarda** | **Mislav Luka Sulić** |
 |:--------------------------------:|:------------------:|:---------------:|:---------------:|:-----------------:|:-----------------:|:-------------------:|:---------------------:|
-|       Upravljanje Projektom      |                    |        20       |                 |        0          |         0         |                     |           2            |
-|      Opis projektnog zadatka     |                    |        0        |                 |        0          |         0         |                     |           0            |
-|       Funkcionalni zahtjevi      |                    |        0        |                 |        0          |         0         |                     |           0            |
-|      Opis pojedinih obrazaca     |                    |        0        |                 |        0          |         0         |                     |           0            |
-|         Dijagram obrazaca        |                    |        0        |                 |        0          |         0         |                     |           0            |
-|      Sekvencijski dijagrami      |                    |        0        |                 |        0          |         0         |                     |           0            |
-|       Opis ostalih zahtjeva      |                    |        0        |                 |        0          |         0         |                     |           0            |
-|   Arhitektura i dizajn sustava   |                    |        0        |                 |        5          |         0         |                     |           0            |
-|           Baza podataka          |                    |        10       |                 |        10         |         0         |                     |           0            |
-|         Dijagram razreda         |                    |        0        |                 |        2          |         0         |                     |           0            |
-|          Dijagram stanja         |                    |        0        |                 |        0          |         0         |                     |           0            |
-|        Dijagram aktivnosti       |                    |        0        |                 |        0          |         0         |                     |           1            |
-|        Dijagram komponenti       |                    |        0        |                 |        0          |         0         |                     |           0            |
-|   Korištene tehnologije i alati  |                    |        0        |                 |        5          |         0         |                     |           0            |
-| Ispitivanje programskog rješenja |                    |        10       |                 |        0          |         0         |                     |           0            |
-|       Dijagram razmještaja       |                    |        0        |                 |        0          |         0         |                     |           0            |
-|     Upute za puštanje u pogon    |                    |        0        |                 |        0          |         0         |                     |           0            |
-|        Dnevnik sastajanja        |                    |        0        |                 |        0          |         0         |                     |           0            |
-|      Zaključak i budući rad      |                    |        0        |                 |        0          |         0         |                     |           0            |
-|         Popis literature         |                    |        0        |                 |        0          |         0         |                     |           0            |
-|    Razvoj aplikacije             |                    |        80       |                 |        50          |         60        |                     |           54            |
+|       Upravljanje Projektom      |                    |        20       |                 |        0          |         0         |          15           |           2            |
+|      Opis projektnog zadatka     |                    |        0        |                 |        0          |         0         |           2          |           0            |
+|       Funkcionalni zahtjevi      |                    |        0        |                 |        0          |         0         |           6          |           0            |
+|      Opis pojedinih obrazaca     |                    |        0        |                 |        0          |         0         |           6          |           0            |
+|         Dijagram obrazaca        |                    |        0        |                 |        0          |         0         |           0          |           0            |
+|      Sekvencijski dijagrami      |                    |        0        |                 |        0          |         0         |           0           |           0            |
+|       Opis ostalih zahtjeva      |                    |        0        |                 |        0          |         0         |           2          |           0            |
+|   Arhitektura i dizajn sustava   |                    |        0        |                 |        5          |         0         |           5          |           0            |
+|           Baza podataka          |                    |        10       |                 |        10         |         0         |           0          |           0            |
+|         Dijagram razreda         |                    |        0        |                 |        2          |         0         |           0          |           0            |
+|          Dijagram stanja         |                    |        0        |                 |        0          |         0         |           0          |           0            |
+|        Dijagram aktivnosti       |                    |        0        |                 |        0          |         0         |           3          |           1            |
+|        Dijagram komponenti       |                    |        0        |                 |        0          |         0         |           0          |           0            |
+|   Korištene tehnologije i alati  |                    |        0        |                 |        5          |         0         |           0          |           0            |
+| Ispitivanje programskog rješenja |                    |        10       |                 |        0          |         0         |           2          |           0            |
+|       Dijagram razmještaja       |                    |        0        |                 |        0          |         0         |           0          |           0            |
+|     Upute za puštanje u pogon    |                    |        0        |                 |        0          |         0         |           5          |           0            |
+|        Dnevnik sastajanja        |                    |        0        |                 |        0          |         0         |           5          |           0            |
+|      Zaključak i budući rad      |                    |        0        |                 |        0          |         0         |           2          |           0            |
+|         Popis literature         |                    |        0        |                 |        0          |         0         |           1         |           0            |
+|    Razvoj aplikacije             |                    |        80       |                 |        50          |         60        |          5           |           54            |
 # Dijagram pregleda promjena
 
 # Kjučni izazovi i rješenja
